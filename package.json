@@ -6,9 +6,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "postinstall": "prisma skills sync || exit 0"
   },
   "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.121.0",
     "lucide-react": "^1.94.0",
     "next": "16.5.3",
     "react": "19.3.1",
@@ -21,6 +24,8 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "prisma": "^8.0.0-rc.45",
+    "supabase": "^3.7.0",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }
