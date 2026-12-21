@@ -1,7 +1,5 @@
+import Dashboard from "./dashboard/page";
+
 export default function Home(){
-  return (<div className="h-lvh">
-    <div className="h-full flex justify-center items-center font-bold text-2xl">
-      Ganpati Library
-    </div>
-  </div>)
+  return (<Dashboard />)
 }
