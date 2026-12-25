@@ -18,11 +18,22 @@ export async function POST(req : NextRequest){
             throw new Error();
         }
 
-        const token = jwt.sign({user_data} , process.env.JWT_SECRET!);
+        const token = jwt.sign({user_data} , process.env.JWT_SECRET!, { expiresIn: '1d' });
 
-        return NextResponse.json({
-            token : token
-        }, {status : 200})
+        const response = NextResponse.json(
+            { msg: "Login successful" },
+            { status: 200 }
+        );
+
+        response.cookies.set('GL_Token', token, {
+            httpOnly: true, // Prevents client-side JS (XSS) from reading the token
+            secure: process.env.NODE_ENV === 'production', // HTTPS only in production
+            sameSite: 'lax', // Protects against CSRF while allowing normal navigation
+            path: '/', // Makes the cookie available across all routes (/dashboard, /seat, etc.)
+            maxAge: 60 * 60 * 24, // 1 day in seconds
+        });
+
+        return response;
     }
     catch(err){
         return NextResponse.json({

@@ -8,8 +8,8 @@ export function proxy(request: NextRequest) {
         return NextResponse.redirect(new URL('/dashboard', request.url));
     }
 
-    // jwt auth - For protected route
-    const authUser = true;
+    // jwt auth token - For protected route
+    const authUser = request.cookies.get('GL_Token')?.value;
     if(authUser){
         return NextResponse.next();
     }
