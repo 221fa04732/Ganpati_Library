@@ -19,11 +19,11 @@ export default function Footer(){
                             </div>
                         </div>
                         <div>
-                            <button className="bg-yellow-100 hover:bg-yellow-200 px-10 py-5 rounded-xl hover:scale-105 cursor-pointer font-semibold">Join Our Community →</button>
+                            <button className="bg-yellow-200 hover:bg-yellow-300 px-10 py-5 rounded-xl hover:scale-105 cursor-pointer font-semibold text-black">Join Our Community →</button>
                         </div>
                     </div>
                     <div className="flex flex-col justify-start items-start gap-2">
-                        <div className="font-bold pb-6">NAVIGATE</div>
+                        <div className="font-bold pb-6 text-yellow-500">NAVIGATE</div>
                         <button className="cursor-pointer hover:text-yellow-500">Dashboard</button>
                         <button className="cursor-pointer hover:text-yellow-500">Contact Us</button>
                         <button className="cursor-pointer hover:text-yellow-500">Refund</button>
@@ -31,19 +31,19 @@ export default function Footer(){
                         <button className="cursor-pointer hover:text-yellow-500">Terms & Conditions</button>
                     </div>
                     <div className="flex flex-col justify-start items-start gap-2">
-                        <div className="font-bold pb-6">GET IN TOUCH</div>
+                        <div className="font-bold pb-6 text-yellow-500">GET IN TOUCH</div>
                         <div className="flex justify-center items-center gap-6 cursor-pointer ">
-                            <Phone  className="hover:scale-110"/>
+                            <Phone  className="hover:scale-115 hover:text-yellow-500"/>
                             <div className="flex flex-col">
                                 <span className="text-xs">Primary Line</span>
-                                <span className="font-semibold">+91- 0000000000</span>
+                                <span className="font-semibold text-yellow-500">+91- 0000000000</span>
                             </div>
                         </div>
                         <div className="flex justify-center items-center gap-6 cursor-pointer">
-                            <Mail className="hover:scale-110"/>
+                            <Mail className="hover:scale-115 hover:text-yellow-500"/>
                             <div className="flex flex-col">
                                 <span className="text-xs">Email Support</span>
-                                <span className="font-semibold">xyz@gmail.com</span>
+                                <span className="font-semibold text-yellow-500">xyz@gmail.com</span>
                             </div>
                         </div>
                     </div>
